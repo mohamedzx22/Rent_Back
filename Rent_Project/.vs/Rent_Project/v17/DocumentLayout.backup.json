@@ -1,0 +1,789 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Migrations\\20251115131309_rentcreateDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Rent_Project\\Migrations\\20251115131309_rentcreateDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\model\\rentappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\model\\rentappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\migrations\\rentappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\migrations\\rentappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\iproposalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\iproposalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__ProjectModels/Rent/True/SqlTable/dbo.Masseges.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\services\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\services\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\proposaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\proposaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\postactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\postactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\messagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\messagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\hubs\\nameidentifieruseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\hubs\\nameidentifieruseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\hubs\\messagehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\hubs\\messagehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\services\\refreshtokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\services\\refreshtokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\messagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\messagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\proposalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\proposalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\proposalwithpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\proposalwithpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\landlorddtoforadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\landlorddtoforadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\landlordactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\landlordactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\refreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\refreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\helpers\\encryptionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\helpers\\encryptionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\controllers\\proposalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\controllers\\proposalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\services\\irefreshtokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\services\\irefreshtokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\postrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\postrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\postdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\postdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\services\\proposalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\services\\proposalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\rent_project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\rent_project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\controllers\\savepostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\controllers\\savepostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\createpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\createpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\model\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\model\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\repository\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\repository\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\model\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\model\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\dto\\createmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\dto\\createmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|c:\\users\\dell\\source\\repos\\rentproject\\rent_project\\rent_project\\controllers\\landlordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1991DD-BA2B-4305-BE57-6556F4C75498}|Rent_Project\\Rent_Project.csproj|solutionrelative:rent_project\\controllers\\landlordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\User.cs",
+              "RelativeToolTip": "Rent_Project\\Model\\User.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:24:37.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251115131309_rentcreateDB.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Migrations\\20251115131309_rentcreateDB.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Migrations\\20251115131309_rentcreateDB.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Migrations\\20251115131309_rentcreateDB.cs",
+              "RelativeToolTip": "Rent_Project\\Migrations\\20251115131309_rentcreateDB.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:13:09.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProposalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IProposalRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\IProposalRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IProposalRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\IProposalRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvw0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T15:55:26.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\PostController.cs",
+              "RelativeToolTip": "Rent_Project\\Controllers\\PostController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAArwLgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:58:17.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\appsettings.json",
+              "RelativeDocumentMoniker": "Rent_Project\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\appsettings.json",
+              "RelativeToolTip": "Rent_Project\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-26T13:14:01.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\AccountService.cs",
+              "RelativeToolTip": "Rent_Project\\Services\\AccountService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAuwJQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T22:49:10.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Rent_Project\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T17:12:59.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dbo.Masseges.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__ProjectModels/Rent/True/SqlTable/dbo.Masseges.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__ProjectModels/Rent/True/SqlTable/dbo.Masseges.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-03T13:57:40.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RentAppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Migrations\\RentAppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Migrations\\RentAppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Migrations\\RentAppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Rent_Project\\Migrations\\RentAppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:06:43.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RentAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\RentAppDbContext.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Model\\RentAppDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\RentAppDbContext.cs",
+              "RelativeToolTip": "Rent_Project\\Model\\RentAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:06:51.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProposalDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\ProposalDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\ProposalDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\ProposalDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\ProposalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T19:08:33.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "Rent_Project\\Controllers\\MessageController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowCgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T22:50:26.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MessageService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\MessageService.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Services\\MessageService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\MessageService.cs",
+              "RelativeToolTip": "Rent_Project\\Services\\MessageService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T21:46:11.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Program.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Program.cs",
+              "RelativeToolTip": "Rent_Project\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAHkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T14:13:58.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IGenericRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T15:35:25.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MessageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\MessageRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\MessageRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\MessageRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\MessageRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T17:35:49.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PostActionDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\PostActionDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\PostActionDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\PostActionDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\PostActionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T14:29:31.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NameIdentifierUserIdProvider.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Hubs\\NameIdentifierUserIdProvider.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Hubs\\NameIdentifierUserIdProvider.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Hubs\\NameIdentifierUserIdProvider.cs",
+              "RelativeToolTip": "Rent_Project\\Hubs\\NameIdentifierUserIdProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T23:03:46.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MessageHub.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Hubs\\MessageHub.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Hubs\\MessageHub.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Hubs\\MessageHub.cs",
+              "RelativeToolTip": "Rent_Project\\Hubs\\MessageHub.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T17:58:39.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RefreshTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\RefreshTokenService.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Services\\RefreshTokenService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\RefreshTokenService.cs",
+              "RelativeToolTip": "Rent_Project\\Services\\RefreshTokenService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAASwD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T23:04:06.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MessageDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\MessageDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\MessageDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\MessageDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\MessageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T15:11:30.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Rent_Project\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T21:31:19.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProposalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\ProposalRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\ProposalRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\ProposalRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\ProposalRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwB8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T15:54:04.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProposalWithPostDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\ProposalWithPostDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\ProposalWithPostDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\ProposalWithPostDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\ProposalWithPostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T15:53:35.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAmwF0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:57:23.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IUserRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T22:48:34.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LandlordDtoForAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\LandlordDtoForAdmin.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\LandlordDtoForAdmin.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\LandlordDtoForAdmin.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\LandlordDtoForAdmin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T23:37:11.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LandlordActionDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\LandlordActionDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\LandlordActionDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\LandlordActionDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\LandlordActionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T23:37:09.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RefreshTokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\RefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\RefreshTokenRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\RefreshTokenRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\RefreshTokenRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T22:59:43.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EncryptionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Helpers\\EncryptionHelper.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Helpers\\EncryptionHelper.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Helpers\\EncryptionHelper.cs",
+              "RelativeToolTip": "Rent_Project\\Helpers\\EncryptionHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T14:46:01.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProposalController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\ProposalController.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Controllers\\ProposalController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\ProposalController.cs",
+              "RelativeToolTip": "Rent_Project\\Controllers\\ProposalController.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAmwD0BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T20:42:24.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RefreshTokenRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\RefreshTokenRequestDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\RefreshTokenRequestDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\RefreshTokenRequestDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\RefreshTokenRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:18:50.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IRefreshTokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IRefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\IRefreshTokenRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IRefreshTokenRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\IRefreshTokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T23:05:13.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRefreshTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\IRefreshTokenService.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Services\\IRefreshTokenService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\IRefreshTokenService.cs",
+              "RelativeToolTip": "Rent_Project\\Services\\IRefreshTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T23:03:59.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\PostRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\PostRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\PostRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\PostRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwKQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T17:09:07.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PostDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\PostDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\PostDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\PostDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\PostDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T00:05:59.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ProposalService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\ProposalService.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Services\\ProposalService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Services\\ProposalService.cs",
+              "RelativeToolTip": "Rent_Project\\Services\\ProposalService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T18:59:34.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAOgUAAAAAAAAAAASwPoUAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-04-26T13:46:15.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SavePostController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\SavePostController.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Controllers\\SavePostController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\SavePostController.cs",
+              "RelativeToolTip": "Rent_Project\\Controllers\\SavePostController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAgwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T16:33:24.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Rent_Project.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Rentproject\\Rent_Project\\Rent_Project\\Rent_Project.csproj",
+              "RelativeDocumentMoniker": "Rent_Project\\Rent_Project.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Rentproject\\Rent_Project\\Rent_Project\\Rent_Project.csproj",
+              "RelativeToolTip": "Rent_Project\\Rent_Project.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-01T17:57:16.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreatePostDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\CreatePostDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\CreatePostDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\CreatePostDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\CreatePostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T14:05:22.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\Post.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Model\\Post.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\Post.cs",
+              "RelativeToolTip": "Rent_Project\\Model\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T17:10:31.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IMessageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IMessageRepository.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Repository\\IMessageRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Repository\\IMessageRepository.cs",
+              "RelativeToolTip": "Rent_Project\\Repository\\IMessageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:06:56.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:59:57.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\Message.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Model\\Message.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Model\\Message.cs",
+              "RelativeToolTip": "Rent_Project\\Model\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T20:54:34.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CreateMessageDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\CreateMessageDto.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\DTO\\CreateMessageDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\DTO\\CreateMessageDto.cs",
+              "RelativeToolTip": "Rent_Project\\DTO\\CreateMessageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T21:53:41.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LandlordController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\LandlordController.cs",
+              "RelativeDocumentMoniker": "Rent_Project\\Controllers\\LandlordController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\RentProject\\Rent_Project\\Rent_Project\\Controllers\\LandlordController.cs",
+              "RelativeToolTip": "Rent_Project\\Controllers\\LandlordController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAIBJwGUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:58:11.719Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
